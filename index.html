@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ilustraciones Juan AH</title>
+</head>
+<body bgcolor="yellow">
+    <table width="100%" height="200" >
+        <tr>
+            <td width="30%"><center> <img width="130px" height="130px" src="imagenes/log.png" alt=""></center></td>
+            <td> <center><p><h1> <font color="red">Rosita Horna Cruz</font></h1></p>
+            <P><H1><font color="blue"></font> </H1></P> </center>         
+            </td>
+        </tr>
+    </table>
+    <table width="100%">
+        <tr bgcolor="red" height="30">
+            <td width="30%"> <font size="6px"> <font color="white"> <center>Empresa</center> </font></font></td>
+            <td width="40%"> <font color="white"> <font size="6px"> <center>Servicios</center>  </font> </font>  </td>
+            <td width="30%"><font size="6px"><center><font color="white">Productos </font></center>  </font>            </td>
+        </tr>
+    </table>
+    <table width="100%">
+        <tr heigth="400">
+            <td width="30%"><marquee behavior="alternate"><h1><font color="blue">ELIGE YA</font></h1></marquee></td>
+            
+           
+            
+            <td width="70%">
+                <form action="">
+                    <form action="/submit-form" method="post">
+    <fieldset>
+        <legend>Ingresa tus datos</legend>
+
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre">
+        <br>
+
+        <label for="email">Correo</label>
+        <input type="email" id="email" name="email">
+        <br>
+
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" name="password">
+        <br>
+
+        <label for="nacimiento">Fecha de nacimiento</label>
+        <input type="date" id="nacimiento" name="nacimiento">
+        <br>
+
+        <label for="curriculum">Ingresa tu Curriculum</label>
+        <input type="file" id="curriculum" name="curriculum">
+        <br>
+
+        <label for="comentario">Comentario</label>
+        <textarea id="comentario" name="comentario" cols="40" rows="5"></textarea>
+    </fieldset>
+
+    <fieldset>
+        <legend>Elige el tipo de ilustración</legend>
+
+        <input type="radio" id="boceto" name="tipo_ilustracion" value="boceto" checked>
+        <label for="boceto">Boceto</label>
+        <br>
+
+        <input type="radio" id="delineado" name="tipo_ilustracion" value="delineado">
+        <label for="delineado">Delineado</label>
+        <br>
+
+        <input type="radio" id="coloreado" name="tipo_ilustracion" value="coloreado">
+        <label for="coloreado">Coloreado</label>
+        <br>
+
+        <input type="radio" id="completo" name="tipo_ilustracion" value="completo">
+        <label for="completo">Completo</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Elige tipo de pago</legend>
+        <select id="pago" name="pago">
+            <option value="yape">Yape</option>
+            <option value="pago_efectivo">PagoEfectivo</option>
+            <option value="paypal">PayPal</option>
+        </select>
+    </fieldset>
+
+                <fieldset>
+                <legend>Satisfacción por la atención</legend>
+
+                <input type="checkbox" id="bueno" name="satisfaccion" value="bueno">
+                <label for="bueno">Bueno</label>
+                <br>
+
+                <input type="checkbox" id="regular" name="satisfaccion" value="regular">
+                <label for="regular">Regular</label>
+                <br>
+
+                <input type="checkbox" id="malo" name="satisfaccion" value="malo">
+                <label for="malo">Malo</label>
+                </fieldset>
+    
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+                </form>
+        </td>
+        </tr>
+    </table>  
+</body>
+</html>
